@@ -1,0 +1,400 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Prompt", sans-serif;
+  background-color: #010b12;
+  color: white;
+  padding-top: 120px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #010b12;
+  padding: 40px 60px;
+  font-family: "Prompt", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+  position: fixed;  
+  top: 0;           
+  left: 0;          
+  width: 100%;      
+  z-index: 1000;
+}
+
+.logo img {
+  height: 25px;
+  width: auto;
+  font-family: "Prompt", sans-serif;
+  font-weight: 400;
+  font-style: normal;  
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #39ff13;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.signin-btn {
+  background-color: #39ff13;
+  color: #010b12;
+  padding: 10px 30px;
+  display: flex;           
+  align-items: center;     
+  border-radius: 50px;
+  text-decoration: none;
+  font-family: "Prompt", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  transition: background-color 0.3s;
+}
+
+.signin-btn:hover {
+  background-color: #2fd20f;
+}
+
+.signin-btn:active {
+  background-color: #39ff13;
+  color: #010b12 !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.about-image-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-image {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.about-title {
+  position: absolute;
+  right: 10%;
+  text-align: right;
+  font-size: 3rem;
+  font-weight: 700;
+  font-family: 'League Spartan', sans-serif;
+}
+
+.highlight {
+  color: #39ff13;
+}
+
+.welcome-to-noisecore {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px 20px 20px;
+  text-align: center;
+}
+
+.welcome-inline {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.welcome-inline h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+.logo-h2 {
+  height: 2rem;
+  width: auto;
+  margin-bottom: 4px;
+}
+
+.about-description {
+  text-align: center;
+  max-width: 900px;
+  margin: 20px auto 60px;
+  padding: 0 20px;
+  font-size: 1.1rem;
+}
+
+.section-block {
+  background-color: #1e1f21;
+  border-radius: 20px;
+  padding: 40px 30px;
+  margin: 30px 20px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-block h2 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+.section-block p {
+  font-size: 1rem;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  background-color: #1e1f21;
+  color: white;
+  height: 200px;
+  padding: 20px 60px;
+  align-items: center;
+  font-size: 0.9rem;
+  margin-top: 40px;
+  border-top-left-radius: 30px;  
+  border-top-right-radius: 30px; 
+}
+
+.footer-logo img {
+  height: 25px;       
+  display: block;
+  margin: 25px auto 25px auto;  
+  align-items: center;
+}
+
+.footer-content a {
+  display: flex;
+  color: #39ff13;
+  text-decoration: none;
+  margin: 0 5px;
+  transition: color 0.3s;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-content a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto 0 auto;
+  padding: 20px 60px;
+  font-size: 0.9rem;
+}
+
+.footer-nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px; 
+  flex-wrap: wrap; 
+  margin-top: 10px;
+}
+
+.footer-nav a {
+  color: #39ff13;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+  color: white;
+}
+
+@media screen and (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 15px;
+    align-items: center;
+    height: auto;
+  }
+
+  .logo img {
+    height: 30px;
+    margin-top: 30px;
+  }
+
+  .menu-toggle {
+    display: block;
+    align-self: flex-end;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  #nav-menu {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  #nav-menu.active {
+    display: flex;
+  }
+
+  nav#nav-menu ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+  }
+
+  nav#nav-menu ul li {
+    width: 100%;
+    text-align: center;
+  }
+
+  nav#nav-menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+  }
+
+  .signin-btn {
+    width: 120px;
+    color: #010b12;
+    background-color: #39ff13;
+    text-align: center;
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 30px;
+    transition: 0.3s;
+    text-decoration: none;
+  }
+
+  .about-image-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-image {
+    max-height: 300px;
+    object-fit: cover;
+  }
+
+  .about-title {
+    position: absolute;
+    right: 5%;
+    font-size: 2rem;
+    text-align: right;
+  }
+
+  .welcome-to-noisecore {
+    margin: 40px 10px 20px;
+    padding: 0 10px;
+  }
+
+  .welcome-inline {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .welcome-inline h2 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .logo-h2 {
+    height: 1.5rem;
+  }
+
+  .about-description {
+    font-size: 1rem;
+    padding: 0 10px;
+    margin: 20px auto 40px;
+  }
+
+  .section-block {
+    padding: 25px 20px;
+    margin: 20px 10px;
+  }
+
+  .section-block h2 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .section-block p {
+    font-size: 0.95rem;
+    text-align: justify;
+  }
+
+  footer {
+    height: auto; 
+    padding: 20px 20px; 
+    border-radius: 2; 
+  }
+
+  .footer-logo img {
+    height: 20px; 
+    margin: 15px auto; 
+    display: block;
+  }
+
+  .footer-content {
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .footer-nav {
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 15px;
+  }
+
+  .footer-nav a {
+    font-size: 1rem;
+    margin: 0 auto;
+    display: inline-block;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 20px;
+    font-size: 0.85rem;
+  }
+
+  .footer-bottom p {
+    margin: 0;
+    text-align: center;
+  }
+}
